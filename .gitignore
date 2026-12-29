@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables & secrets
+.env
+
+# Local vector database & model caches
+qdrant_db/
+.cache/
+
+# Downloaded sample repos & PDFs (prevent nested git repos & large binaries)
+data/
+
+# OS & Editor files
+.vscode/
+.DS_Store
+Thumbs.db
